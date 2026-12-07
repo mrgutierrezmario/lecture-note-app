@@ -1,11 +1,11 @@
 fastapi==0.165.0
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 sqlalchemy[asyncio]==2.1.9
 asyncpg==0.32.0
 alembic==1.20.1
-boto3==1.44.9
+boto3==1.44.14
 python-dotenv==1.2.4
-httpx==0.28.1
+httpx==0.29.0
 requests==2.34.2
 faster-whisper==1.2.1
 # av 11 has no aarch64 wheel and builds against system FFmpeg; 12.x ships
@@ -22,4 +22,4 @@ bcrypt==5.0.0
 # Encrypts stored Google refresh tokens (google_drive.py).
 cryptography>=50.0.2
 # PDF export of notes/transcript/Q&A (documents_export.py).
-reportlab==5.1.0
+reportlab==5.1.2
