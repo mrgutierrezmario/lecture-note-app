@@ -1,16 +1,16 @@
-fastapi==0.165.2
-uvicorn[standard]==0.55.0
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
 sqlalchemy[asyncio]==2.1.10
 asyncpg==0.32.0
 alembic==1.20.1
-boto3==1.44.19
+boto3==1.44.23
 python-dotenv==1.2.4
 httpx==0.29.0
 requests==2.34.2
 faster-whisper==1.2.1
 # av 11 has no aarch64 wheel and builds against system FFmpeg; 12.x ships
 # manylinux wheels with FFmpeg bundled. faster-whisper 1.0.2 widens the pin.
-av>=19.0.2,<20
+av>=19.1.0,<20
 websockets==17.4
 pydantic==2.14.4
 pydantic-settings==2.16.4
